@@ -2,9 +2,8 @@
 
 static int	ft_strlen(char *s)
 {
-	int	i;
+	int	i = 0;
 
-	i = 0;
 	while (s[i])
 		i++;
 	return (i);
@@ -12,7 +11,8 @@ static int	ft_strlen(char *s)
 
 static void	ft_putstr(char *s)
 {
-	write(1, s, ft_strlen(s));
+	int len = ft_strlen(s);
+	write(1, s, len);
 }
 
 static int	wdmatch(char *s1, char *s2)

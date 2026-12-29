@@ -20,8 +20,7 @@ static int	wdmatch(char *s1, char *s2)
 	int	i;
 	int	j;
 
-	i = 0;
-	j = 0;
+	i = j = 0;
 	while (s1[i] && s2[j])
 	{
 		if (s1[i] == s2[j])
